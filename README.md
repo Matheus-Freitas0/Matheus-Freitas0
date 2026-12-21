@@ -1,101 +1,41 @@
-# 👋 Olá, eu sou o Matheus Freitas
+# Matheus Freitas
 
-Desenvolvedor **Full Stack** apaixonado por tecnologia, arquitetura de software e soluções inteligentes. Tenho experiência no desenvolvimento de aplicações web escaláveis e performáticas, atuando em todas as camadas da stack — do banco de dados ao front-end.
+**Desenvolvedor Full Stack Java e React**, em São Paulo. Fundador da [DevShop](https://softwarehouse.devshop.com.br).
 
-Sou movido por desafios que me impulsionem a aprender mais, aplicar boas práticas de engenharia de software e entregar valor com eficiência e qualidade.
+Desenvolvo desde 2024, primeiro em fábrica de software e hoje também nos sistemas da minha própria empresa. Formado em Análise e Desenvolvimento de Sistemas pela FMU.
 
----
+Aberto a oportunidades como desenvolvedor full stack, em São Paulo ou remoto.
 
-## 🚀 Tecnologias & Ferramentas
+[LinkedIn](https://www.linkedin.com/in/matheus-m-freitas) · [E-mail](mailto:moncaomatheus@gmail.com) · [DevShop](https://softwarehouse.devshop.com.br)
 
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40"/>
-</p>
+## Projeto em destaque: Libras Connect
 
----
+Reconhece sinais de Libras pela câmera e mostra o texto em português. Foi meu projeto de conclusão de curso.
 
-### ⚙️ Stack que utilizo no dia a dia:
+O navegador detecta os pontos das mãos com MediaPipe, e a API em Java compara o movimento com os sinais cadastrados usando DTW (Dynamic Time Warping).
 
-- **Front-end:** React, HTML, CSS, JavaScript, TypeScript, Material UI, Vite, Axios, JSP, EJS
-- **Back-end:** Node.js, Express, Java (Spring Boot), JWT, JPA/Hibernate, Lombok
-- **Banco de Dados:** PostgreSQL, MySQL, MongoDB, Flyway, DBeaver
-- **DevOps:** Docker, Git, GitHub Actions, Git Flow, Linux
-- **Testes:** JUnit, Mockito
-- **Extras:** Swagger, RESTful APIs, Postman, IntelliJ IDEA, VSCode, JasperReports, Arquitetura MVC
+[Código do backend](https://github.com/Matheus-Freitas0/librasConnect-backend) · [Código do frontend](https://github.com/Matheus-Freitas0/librasConnect-frontend)
 
----
+## Outros projetos com código aberto
 
-## 🔥 GitHub Stats
+| Projeto | O que mostra | Tecnologias |
+| --- | --- | --- |
+| [Orders Manager](https://github.com/Matheus-Freitas0/orders-manager) e [Order Payment](https://github.com/Matheus-Freitas0/order-payment) | Pedidos e pagamentos em dois serviços que conversam por fila | Node.js, TypeScript, RabbitMQ, Redis, MySQL, MongoDB |
+| [Cibus](https://github.com/Matheus-Freitas0/Cibus-project) | API de restaurantes com migrações e testes | Java 21, Spring Boot, JPA, Flyway, MySQL |
+| [Spring Security com JWT](https://github.com/Matheus-Freitas0/Poc-Spring-Security) | Login e rotas protegidas com chaves RSA | Java 21, Spring Security, OAuth2 |
+| [Map Leaflet](https://github.com/Matheus-Freitas0/Map-Leaflet-react) | Mapa de imóveis com filtros e agrupamento | React, Leaflet, Material UI |
+| [Gerador de contratos](https://github.com/Matheus-Freitas0/contract-creator-react) | Formulário em etapas que gera contrato em Word | React, React Hook Form, Yup |
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Matheus-Freitas0&theme=dark)
+## Sistemas de código fechado
 
----
+- **DevHub (DevShop):** reúne vendas, estoque, separação de pedidos, financeiro e notas fiscais de várias contas de marketplace. Java 21, Spring Boot, React, PostgreSQL, Redis e RabbitMQ.
+- **DevInvoice (DevShop):** emissão de notas fiscais. Go, React, TypeScript e PostgreSQL.
+- **[Direto Construtora](https://www.diretoconstrutora.com.br) (Edn Solutions):** portal de imóveis, em que fui o principal desenvolvedor do frontend. React, Vite e Material UI.
 
-## 💼 Experiência
+## Tecnologias
 
-Tenho experiência no desenvolvimento de sistemas completos, desde landing pages e CRUDs simples até sistemas administrativos robustos, APIs REST seguras e aplicações de back-end orientadas a microsserviços.
-
-Trabalho com foco em **boas práticas**, como:
-- Clean Code & SOLID
-- Versionamento de código limpo
-- Arquitetura escalável e reutilizável
-- Integração contínua e deploy automatizado
-
----
-
-## 🛠️ Projetos Recentes
-### [🔐 POC Spring Security - JWT](https://github.com/Matheus-Freitas0/Poc-Spring-Security)
-Prova de conceito com Spring Boot e Spring Security, implementando autenticação e autorização via JWT com chaves RSA. Inclui controle de acesso a rotas privadas, criptografia com BCrypt e uso de banco H2 em memória.
-
-Stack: Java 21, Spring Boot 3.5.3, Spring Security, OAuth2, JWT, JPA, H2, Maven
-
----
-
-### [POC OpenFeign - Consulta de CEP](https://github.com/Matheus-Freitas0/Poc-OpenFeign)
-Projeto que demonstra o uso do Spring Cloud OpenFeign para consumir APIs REST de forma declarativa. Realiza integração com a API pública ViaCEP, retornando os dados de endereço a partir de um CEP.
-
-Stack: Java 21, Spring Boot 3.5.3, Spring Cloud 2025.0.0, OpenFeign, Maven
-
----
-
-### [🧩 Componentes Material UI](https://github.com/Matheus-Freitas0/Componentes_MaterialUI)
-Biblioteca de componentes React reutilizáveis construída com Material UI v6. Focada em responsividade, design elegante e facilidade de integração em projetos modernos.
-
-Stack: React, JavaScript, Material UI v6, Vite
-
----
-
-## 🎯 Objetivos Atuais
-
-- Aprofundar conhecimentos em DevOps (CI/CD, containers, infraestrutura)
-- Dominar arquitetura de microsserviços e boas práticas de design
-- Contribuir com projetos open-source
-- Aprender tecnologias emergentes como IA e n8n
-- Explorar padrões de SEO e boas praticas no front-end
-
----
-
-## 📫 Contato
-
-- ✉️ **Email:** [moncaomatheus@gmail.com](mailto:moncaomatheus@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/matheus-m-freitas](https://www.linkedin.com/in/matheus-m-freitas)
-
----
-
-## 🤝 Vamos Colaborar?
-
-Estou aberto a contribuições, parcerias ou freelas! Se tiver uma ideia ou projeto em mente, entre em contato. Será um prazer trabalharmos juntos! 🚀
+- **Backend:** Java, Spring Boot, Spring Security, JPA/Hibernate, Go, Node.js
+- **Frontend:** React, TypeScript, JavaScript, Material UI, Nuxt, JSP
+- **Dados e mensageria:** PostgreSQL, MySQL, Flyway, Redis, RabbitMQ
+- **Testes:** JUnit, Mockito, Jest
+- **Infraestrutura:** Docker, Nginx, Git, Linux
