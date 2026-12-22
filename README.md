@@ -38,6 +38,7 @@ O código é privado, mas posso falar sobre a arquitetura e as decisões de cada
 | **DevHub** | Vendas, estoque, separação de pedidos, financeiro e notas fiscais de várias contas de marketplace. O backend tem cerca de 12 mil testes automatizados. | Java 21, Spring Boot, React, PostgreSQL, Redis, RabbitMQ |
 | **Pipa Mania Hub** | Vendas, estoque, separação de pedidos e notas fiscais da loja Pipa Mania no Mercado Livre e na Shopee. Fiz o projeto completo, do planejamento à publicação. | Java 21, Spring Boot, React, PostgreSQL, Redis, RabbitMQ |
 | **DevInvoice** | Calcula impostos e emite NF-e direto na SEFAZ para outros sistemas. | Go, React, TypeScript, PostgreSQL, RabbitMQ |
+| **DevAuth** | Login central dos sistemas da DevShop, com OAuth2/OIDC, verificação em duas etapas e painel. Adaptado do Casdoor, que é open source. | Go, React, TypeScript, PostgreSQL |
 | **DevNotify** | Envia e-mail, WhatsApp e Pushover por fila, com histórico e painel. | Go, PostgreSQL, RabbitMQ |
 | **[DevLink](https://devlink.devshop.com.br)** | Página de links com painel e métricas de cliques. | Go, React, TypeScript, PostgreSQL, Redis |
 | **[Direto Construtora](https://www.diretoconstrutora.com.br)** | Portal de imóveis da Edn Solutions, em que fui o principal desenvolvedor do frontend. | React, Vite, Material UI |
